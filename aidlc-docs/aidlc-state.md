@@ -1,15 +1,15 @@
 # AI-DLC State Tracking
 
 ## Project Information
-- **Project Type**: 
-- **Start Date**: 
-- **Current Stage**: INCEPTION - Workspace Detection
+- **Project Type**: Greenfield
+- **Start Date**: 2026-12-05
+- **Current Stage**: INCEPTION - Units Generation
 
 ## Workspace State
 - **Existing Code**: No
 - **Reverse Engineering Needed**: No
-- **Workspace Root**: ~/workspace/ai-dlc-template
-- **Assets Found**:
+- **Workspace Root**: /home/clinton/workspace/Domestiva
+- **Assets Found**: README.md (product concept and MVP scope), CLAUDE.md, AI-DLC.md, SUBMODULE_INTEGRATION.md
 
 ## Code Location Rules
 - **Application Code**: Workspace root (NEVER in aidlc-docs/)
@@ -21,24 +21,24 @@
 | Extension | Enabled | Enforcement | Decided At |
 |---|---|---|---|
 | Security Baseline | Yes | Full | Requirements Analysis |
-| Property-Based Testing | Yes | Full | Requirements Analysis |
+| Property-Based Testing | Yes | Full | Requirements Analysis (Enforcement: Full) |
 
 ## Stage Progress
 ### INCEPTION PHASE
-- [ ] Workspace Detection (NOT STARTED)
-- [ ] Requirements Analysis (NOT STARTED)
-- [ ] User Stories (NOT STARTED)
-- [ ] Workflow Planning (NOT STARTED)
-- [ ] Application Design (NOT STARTED)
-- ~~Units Generation~~ (SKIP — single-unit project)
+- [x] Workspace Detection (COMPLETE - greenfield)
+- [x] Requirements Analysis (COMPLETE - approved)
+- [x] User Stories (COMPLETE - approved)
+- [x] Workflow Planning (COMPLETE - approved)
+- [x] Application Design (COMPLETE - approved)
+- [ ] Units Generation (IN PROGRESS - plan created; 8 questions awaiting answers in unit-of-work-plan.md)
 
 ### CONSTRUCTION PHASE
-- [ ] Functional Design (NOT STARTED)
-- ~~NFR Requirements~~ (SKIP — NFRs defined in requirements)
-- ~~NFR Design~~ (SKIP — no NFR Requirements stage)
-- ~~Infrastructure Design~~ (SKIP — static files, no cloud infra)
-- [ ] Code Generation (NOT STARTED)
-- [ ] Build and Test (NOT STARTED)
+- [ ] Functional Design (EXECUTE - planned, per unit)
+- [ ] NFR Requirements (EXECUTE - planned, per unit)
+- [ ] NFR Design (EXECUTE - planned, per unit)
+- [ ] Infrastructure Design (EXECUTE - planned, per unit)
+- [ ] Code Generation (EXECUTE - planned, per unit)
+- [ ] Build and Test (EXECUTE - planned)
 
 ### OPERATIONS PHASE
 - [ ] Operations (PLACEHOLDER)
