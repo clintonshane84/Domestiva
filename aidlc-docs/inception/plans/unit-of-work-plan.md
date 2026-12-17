@@ -37,7 +37,7 @@ B) Two units: Backend, and a single client app that covers both mobile and web
 C) Four units: API, background worker (scheduler and notifications), Mobile app, Manager web app
 D) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ## Question 2 - Code organisation (greenfield)
 How should the code be organised?
@@ -47,7 +47,7 @@ B) Separate repositories per unit
 C) Single application folder with no separate units in the file structure
 D) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ## Question 3 - Shared code between units
 How should types and validation rules be shared between the backend and the clients?
@@ -57,7 +57,7 @@ B) An OpenAPI contract, with clients generated from it
 C) Each unit keeps its own copies, aligned by the API documentation
 D) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: B
 
 ## Question 4 - Build order
 In what order should the units be built?
@@ -67,7 +67,7 @@ B) Backend and mobile first; web after
 C) Mobile first with a mock backend, then backend, then web
 D) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ## Question 5 - Manager features on mobile and web
 The Manager uses both the mobile app and the web app (Clarification 6 A). Which surface owns each manager feature?
@@ -77,7 +77,7 @@ B) Web owns setup, routine editing, working days and the weekly overview; mobile
 C) Web owns all manager features; mobile manager screens are limited to viewing the overview
 D) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: B
 
 ## Question 6 - Story ownership across units
 Most stories cross units (for example, US-19 needs the API, the worker app screen and the blackboard). How should stories be assigned?
@@ -86,7 +86,7 @@ A) Each story has one primary unit that owns its acceptance tests; other units a
 B) Stories are split per unit (for example, "US-19 backend" and "US-19 mobile")
 C) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ## Question 7 - Team and ownership
 Who will build the units?
@@ -95,7 +95,7 @@ A) One developer (you) with AI-assisted generation; units are built in sequence
 B) Several developers, each owning one unit
 C) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: A
 
 ## Question 8 - Background worker placement
 The worker container runs the nightly horizon job and notification dispatch from the same codebase as the API (Clarification 1 A). Where should that code live?
@@ -104,7 +104,7 @@ A) Inside Unit 1 (Backend), built as a second container image
 B) As a separate unit, with its own build and deployment
 C) Other (please describe after [Answer]: tag below)
 
-[Answer]: 
+[Answer]: B
 
 ---
 
