@@ -329,3 +329,25 @@
 **AI Response**: Created aidlc-docs/inception/plans/unit-of-work-plan.md with 8 decomposition questions (unit count, code organisation, shared code, build order, manager surface ownership, story ownership, team, worker placement). Waiting for answers before generating unit artifacts.
 **Context**: Units Generation Part 1 - Steps 1-5. Gate closed until answers received.
 ---
+
+## Units Generation - Plan Answers Received
+**Timestamp**: 2026-12-19T08:53:16Z
+**User Input**: Answers recorded in commit 812f72b "Answer AIDLC questions in aidlc-docs/inception/plans/unit-of-work-plan.md (8 answers)":
+- Q1 -> A
+- Q2 -> A
+- Q3 -> B
+- Q4 -> A
+- Q5 -> B
+- Q6 -> A
+- Q7 -> A
+- Q8 -> B
+**AI Response**: Analysed answers. Accepted without questions: Q4, Q5, Q6, Q7. Conflicts: Q1 (three units) vs Q8 (worker as separate unit, four units); Q2 (shared package) vs Q3 (OpenAPI contract) overlap on API types. Created unit-of-work-clarification-questions.md (Clarifications 1 and 2). Unit artifacts not yet generated.
+**Context**: Units Generation Part 1 - Steps 7-8 (ambiguity analysis and follow-ups)
+---
+
+## Repository Housekeeping
+**Timestamp**: 2026-12-19T08:53:16Z
+**User Input**: "Remove the stray file. Add some verification or clarification questions for the answer conflicts."
+**AI Response**: Removed aidlc-docs/inception/requirements/.requirement-verification-questions.md.swm (editor swap file committed in 7592134) in commit 7c5a431.
+**Context**: Repository housekeeping
+---

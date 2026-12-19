@@ -30,7 +30,7 @@
 - [x] User Stories (COMPLETE - approved)
 - [x] Workflow Planning (COMPLETE - approved)
 - [x] Application Design (COMPLETE - approved)
-- [ ] Units Generation (IN PROGRESS - plan created; 8 questions awaiting answers in unit-of-work-plan.md)
+- [ ] Units Generation (IN PROGRESS - answers received; 2 clarifications awaiting answers in unit-of-work-clarification-questions.md)
 
 ### CONSTRUCTION PHASE
 - [ ] Functional Design (EXECUTE - planned, per unit)
